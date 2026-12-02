@@ -1,0 +1,1 @@
+{"description":"DutyBook — attendance, duty hours, overtime & salary, chat and calls. Firebase Realtime Database (config hardcoded in app.js, no env vars), deployable on Vercel as a static site with no build step.","name":"dutybook-firebase-vercel","private":true,"version":"1.0.0"}

@@ -1,0 +1,98 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    "users": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "phoneIndex": {
+      ".read": true,
+      ".write": true,
+      "$phone": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "sessions": {
+      ".read": true,
+      ".write": true,
+      "$token": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "attendance": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "settings": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "fridayPlans": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "dutyPrompts": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "notifications": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "messageReads": {
+      ".read": true,
+      ".write": true,
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "messages": {
+      ".read": true,
+      ".write": true,
+      "$id": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "calls": {
+      ".read": true,
+      ".write": true,
+      "$id": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "appConfig": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

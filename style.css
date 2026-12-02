@@ -1,0 +1,46 @@
+/* Self-hosted fonts (same woff2 files as QWEN AI — no Google Fonts CDN, so titles render on phone WebViews too) */
+@font-face{font-family:'Fugaz One';font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/fugaz-one-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:100 900;font-display:swap;src:url(./fonts/outfit-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:100 900;font-display:swap;src:url(./fonts/outfit-var-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/hind-siliguri-400-bengali.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1,U+11DF0-11DF1}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:swap;src:url(./fonts/hind-siliguri-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:500;font-display:swap;src:url(./fonts/hind-siliguri-500-bengali.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1,U+11DF0-11DF1}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:500;font-display:swap;src:url(./fonts/hind-siliguri-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:swap;src:url(./fonts/hind-siliguri-600-bengali.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1,U+11DF0-11DF1}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:swap;src:url(./fonts/hind-siliguri-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:swap;src:url(./fonts/hind-siliguri-700-bengali.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1,U+11DF0-11DF1}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:swap;src:url(./fonts/hind-siliguri-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light dark;--bg:#090b0e;--surface:rgb(22 28 34/.66);--surface2:rgb(255 255 255/.055);--surface-solid:#13181e;--text:#f2f4f1;--dim:#9aa8a1;--border:rgb(255 255 255/.09);--gold:#d3ab55;--accent:#22b183;--accent-ink:#04150e;--amber:#eec25e;--danger:#f0766e;--radius:22px;--glass-blur:blur(20px) saturate(1.5);--glass-inset:inset 0 1px 0 0 rgb(255 255 255/.07)}
+@media (prefers-color-scheme:light){:root{--bg:#e9e7df;--surface:rgb(255 255 255/.62);--surface2:rgb(255 255 255/.45);--surface-solid:#fffef9;--text:#191f1c;--dim:#66716a;--border:rgb(25 31 28/.09);--gold:#9c7c2a;--accent:#0f9068;--accent-ink:#fff;--amber:#a8740d;--danger:#c0453f;--glass-inset:inset 0 1px 0 0 rgb(255 255 255/.65)}}
+body{font-family:"Outfit",system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+.bn{font-family:"Hind Siliguri","Outfit",system-ui,sans-serif}
+.font-display,h1,h2{font-family:"Fugaz One","Outfit","Hind Siliguri",system-ui,sans-serif;font-weight:400;letter-spacing:.01em}
+h1{line-height:1.15}
+.ledger-bg{background-color:var(--bg);background-image:radial-gradient(560px 340px at 12% -6%,color-mix(in srgb,var(--accent) 17%,transparent),transparent 70%),radial-gradient(520px 320px at 96% 4%,color-mix(in srgb,var(--gold) 14%,transparent),transparent 70%),radial-gradient(700px 480px at 50% 112%,color-mix(in srgb,var(--accent) 9%,transparent),transparent 70%),linear-gradient(color-mix(in srgb,var(--text) 3.5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--text) 3.5%,transparent) 1px,transparent 1px);background-size:auto,auto,auto,44px 44px,44px 44px;background-attachment:fixed;min-height:100vh}
+.glass,section,.pro-frame{background-color:var(--surface);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);box-shadow:var(--glass-inset)}
+.glass-bar{background-color:color-mix(in srgb,var(--surface-solid) 58%,transparent);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);box-shadow:var(--glass-inset)}
+.glass-pill{background-color:var(--surface);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);box-shadow:var(--glass-inset)}
+.gold-rule{background:linear-gradient(90deg,var(--gold),transparent);height:2px;border-radius:999px}
+button{font-family:inherit;cursor:pointer;min-height:2rem}
+input,textarea,select{font-family:inherit}
+.input{width:100%;border-radius:18px;border:1px solid var(--border);background:var(--surface2);padding:12px 16px;font-size:16px;color:var(--text);outline:none}
+.input::placeholder{color:var(--dim)} .input:focus{border-color:var(--gold)}
+.label{display:block;margin-bottom:6px;font-size:14px;font-weight:500;color:var(--dim)}
+.btn-accent{background:var(--accent);color:var(--accent-ink);border:none;border-radius:var(--radius);padding:12px;font-size:16px;font-weight:700;width:100%}
+.btn-accent:disabled{opacity:.6}
+.card{border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.pill-btn{border-radius:999px;border:1px solid var(--border);padding:6px 12px;font-size:13px;font-weight:600;color:var(--dim);background:transparent}
+.pill-btn.active{border-color:var(--gold);color:var(--gold)}
+.err{color:var(--danger);font-size:14px;margin-top:6px}
+@keyframes ring-pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}70%{box-shadow:0 0 0 16px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.ringing{animation:ring-pulse 1.4s ease-out infinite}
+@keyframes rise-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}} .rise{animation:rise-in .35s ease both}
+.switch{position:relative;height:28px;width:48px;border-radius:999px;border:none;flex-shrink:0;transition:background .2s}
+.switch span{position:absolute;top:2px;height:24px;width:24px;border-radius:999px;background:#fff;transition:left .2s}
+.hidden{display:none!important}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);padding:16px;overflow-y:auto}
+.badge-dot{position:absolute;right:-3px;top:-8px;display:flex;height:18px;min-width:18px;align-items:center;justify-content:center;border-radius:999px;background:var(--danger);padding:0 4px;font-size:10px;font-weight:800;color:#fff;line-height:1}
+input[type=range]{width:100%;accent-color:var(--accent)}
+button svg{pointer-events:none}
+svg{flex-shrink:0}

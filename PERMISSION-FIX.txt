@@ -1,0 +1,20 @@
+DutyBook — PERMISSION DENIED FIX (1 minute) / পারমিশন ফিক্স
+================================================================
+Problem: "Account create failed / Permission denied" means the
+Firebase Realtime Database rules are still locked. The app cannot
+fix this from code — publish the rules once:
+
+1. console.firebase.google.com  ->  project: perfectoryvoices
+2. Build -> Realtime Database   (NOT Firestore Database)
+3. Rules tab (top)
+4. Delete all old text, paste the full contents of
+   database.rules.json from this zip
+5. Click PUBLISH -> wait 1 minute -> reload the site / app
+
+No database yet? Realtime Database -> Create Database -> Start,
+then repeat steps 3-5.
+Test mode expires after 30 days and locks again — publishing the
+rules in database.rules.json is the permanent fix.
+================================================================
+সমস্যা থাকলে login/signup screen-এই একই fix Copy Rules বোতামসহ
+দেখাবে — সেখান থেকে rules copy করে paste করলেই হবে।
